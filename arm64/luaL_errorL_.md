@@ -1,30 +1,17 @@
 # luaL_errorL_ Address
 in ida, open the idb then go to view->open subviews->strings \
-click command + f to search strings, and search `Calling '%.*s' on '%s' failed with an error` \
-head over to the first and only XREF of the string (in this case the string is `Calling '%.*s' on '%s' failed with an error`) \
+click command + f to search strings, and search `configuration execution timed out` \
+head over to the first and only XREF of the string (in this case the string is `configuration execution timed out`) \
 once there, click tab to decompile \
-the function referencing the string is the luaL_errorL_ function: 
-```c
-    {
-      if ( a2 != 0 )
-      {
-        v38 = v65;
-        luaL_errorL_(a1: &v46, a2: *a3);
-        (*(void (__fastcall **)(_BYTE *__return_ptr))(*(_QWORD *)v46 + 184LL))(a1: v66);
-        sub_1024ADDFC(
-          a1: a2,
-          a2: (__int64)"Calling '%.*s' on '%s' failed with an error",
-          a3: v39,
-          a4: v40,
-          a5: v41,
-          a6: v42,
-          a7: v43,
-          a8: v44,
-          a9: v38);
-      }
-    }
-```
 
-**note:** will switch to the `configuration execution timed out` method as it's more stable. \
+the function being called with the args `configuration execution timed out` is the luaL_errorL_ function:
+```c
+  {
+    rep = (_QWORD *)result.__d_.__rep_;
+    result.__d_.__rep_ = std::chrono::steady_clock::now().__d_.__rep_;
+    if ( result.__d_.__rep_ - *rep >= rep[1] )
+      luaL_errorL_(a1, a2: "configuration execution timed out");
+  }
+```
 
 a short video tutorial demonstrating how to find the address for this function in ida will be released soon.
