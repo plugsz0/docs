@@ -25,4 +25,6 @@ the function referencing the string is the luaL_errorL_ function:
     }
 ```
 
+**note:** will switch to the `configuration execution timed out` as it's more stable. \
+
 a short video tutorial demonstrating how to find the address for this function in ida will be released soon.
