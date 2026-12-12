@@ -3,7 +3,7 @@ in ida, open the idb then go to view->open subviews->strings \
 click command + f to search strings, and search `Calling '%.*s' on '%s' failed with an error` \
 head over to the first and only XREF of the string (in this case the string is `Calling '%.*s' on '%s' failed with an error`) \
 once there, click tab to decompile \
-the function referencing the string (`Calling '%.*s' on '%s' failed with an error`) the luaL_errorL_ function: 
+the function referencing the string (`Calling '%.*s' on '%s' failed with an error`) is the luaL_errorL_ function: 
 ```c
     {
       if ( a2 != 0 )
