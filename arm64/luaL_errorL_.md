@@ -24,3 +24,5 @@ the function referencing the string is the luaL_errorL_ function:
       }
     }
 ```
+
+a short video tutorial demonstrating how to find the address for this function in ida will be released soon.
