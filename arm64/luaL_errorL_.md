@@ -25,4 +25,6 @@ the function referencing the string is the luaL_errorL_ function:
     }
 ```
 
+i will switch to the "this function is not supported in type functions" method as it's more stable \
+
 a short video tutorial demonstrating how to find the address for this function in ida will be released soon.
