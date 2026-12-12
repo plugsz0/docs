@@ -1,4 +1,4 @@
-**luaL_errorL_ Address**
+# luaL_errorL_ Address
 in ida, open the idb then go to view->open subviews->strings \
 click command + f to search strings, and search `Calling '%.*s' on '%s' failed with an error` \
 head over to the first and only XREF of the string (in this case the string is `Calling '%.*s' on '%s' failed with an error`) \
