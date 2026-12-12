@@ -2,7 +2,7 @@
 in ida, open the idb then go to view->open subviews->strings \
 click command + f to search strings, and search `Current identity is %d` \
 double click on it \
-head over to the first XREF of the string (in this case the string is `Current identity is %d`) \
+head over to the first and only XREF of the string (in this case the string is `Current identity is %d`) \
 once there, click tab to decompile \
 the  function taking the args `0, "Current identity is %d"` is the print function:
 ```c
