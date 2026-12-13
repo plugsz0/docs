@@ -11,7 +11,7 @@ locate at the function pointer assignment directly under it:
     qword_GLOBAL = (__int64)defer; // used in task.defer(), this is the defer address/function
 ```
 
-the defer function's name has been renamed to `defer` to prevent confusion, in IDA it would look more like this:
+(in this pseudocode, as in all of the docs, functions have been renamed from their `sub_addr` format to their respective function names. this means that the defer function has been renamed to `defer` to avoid confusion. in IDA, it would look more like this):
 ```c
     qword_10736E078 = (__int64)"defer";
     qword_10736E080 = (__int64)sub_1014841FC; // used in task.defer(), this is the defer address/function
