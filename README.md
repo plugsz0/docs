@@ -4,6 +4,8 @@ Currently supports arm64 (silicon) builds only, x86_64 (intel) documentation com
 
 ## Currently Documented
 ### Addresses:
+This documentation currently covers `5` addresses, which are listed below.
+
 `print` | [doc for this function](print.md)
 
 `UpdaterFunction` | [doc for this function](UpdaterFunction.md)
