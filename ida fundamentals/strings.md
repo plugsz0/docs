@@ -1,1 +1,1 @@
-# Strings
+# Strings in IDA
