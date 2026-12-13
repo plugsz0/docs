@@ -18,6 +18,4 @@ the defer function's name has been renamed to `defer` to prevent confusion, in I
 ```
 once you've located the function pointer assigned to defer, you've found the defer function.
 
-for the sake of keeping these docs simple for beginners  
-we are use the string `desynchronize` for this doc as it has only one xref  
-though i personally would use `defer`, it just have more xrefs so to know which one you'd have to go through all or most of them.
+for the sake of keeping these docs simple for beginners we are use the string `desynchronize` for this doc as it has only one xref. i personally would use `defer`, it just has more xrefs so to know which one you'd have to go through all or at least most of them (there's not that many for defer tho only like 4).
