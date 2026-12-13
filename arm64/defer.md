@@ -15,6 +15,7 @@ the defer function's name has been renamed to `defer` to prevent confusion, in I
 ```c
     qword_10736E078 = (__int64)"defer";
     qword_10736E080 = (__int64)sub_1014841FC; // used in task.defer(), this is the defer address/function
+
     // function pointer assigned to defer: sub_1014841FC
 ```
 once you've located the function pointer assigned to defer, you've found the defer function.
