@@ -11,13 +11,13 @@ locate at the function pointer assignment directly under it:
     qword_10736E080 = (__int64)defer; // used in task.defer(), this is the defer address/function
 ```
 
-the defer function's name has been renamed to `defer` to prevent confusion, in IDA it would look something like this:
+the defer function's name has been renamed to `defer` to prevent confusion, in IDA it would look more like this:
 ```c
     qword_10736E078 = (__int64)"defer";
     qword_10736E080 = (__int64)sub_1014841FC; // used in task.defer(), this is the defer address/function
 ```
 once you've located the function pointer assigned to defer, you've found the defer function.
 
-for the sake of keeping these docs simple for beginners, 
-we are use the string `desynchronize` for this doc as it has only one xref,  
+for the sake of keeping these docs simple for beginners  
+we are use the string `desynchronize` for this doc as it has only one xref  
 though i personally would use `defer`, it just have more xrefs so to know which one you'd have to go through all or most of them.
