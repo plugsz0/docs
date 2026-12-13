@@ -4,10 +4,14 @@ Currently supports arm64 (silicon) builds only, x86_64 (intel) documentation com
 
 ## Currently Documented
 ### Addresses:
-`print` | [doc for this function](print.md) \
-`UpdaterFunction` | [doc for this function](UpdaterFunction.md) \
-`luaL_errorL_` | [doc for this function](luaL_errolL_.md) \ 
-`lua_pushlstring_` | [doc for this function](arm64/lua_pushlstring_.md) \
+`print` | [doc for this function](print.md)
+
+`UpdaterFunction` | [doc for this function](UpdaterFunction.md)
+
+`luaL_errorL_` | [doc for this function](luaL_errolL_.md)
+
+`lua_pushlstring_` | [doc for this function](arm64/lua_pushlstring_.md)
+
 `defer` | [doc for this function](arm64/defer.md)
 
 > [!CAUTION]
