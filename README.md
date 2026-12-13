@@ -5,6 +5,6 @@ currently supports arm64 (silicon) builds only, x86_64 (intel) documentation com
 ## currently documented:
 print \
 luaL_errorL_ \
-UpdaterFunction \
+UpdaterFunction
 
 i will make all of the docs and this readme more organised soon.
