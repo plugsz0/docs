@@ -11,7 +11,7 @@ once you're in pseudocode view, navigate from the string we just x-ref'd down to
     if ( v6 == -1 )
       sub_1024ADDFC(a1: v7, a2: "unfinished capture");
     v8 = *(_QWORD *)(v5 + 48);
-    return sub_1024AA39C(a1: v7, a2: v8, a3: v6);
+    return lua_pushlstring_(a1: v7, a2: v8, a3: v6);
   }
 ```
 a short video tutorial demonstrating how to find the address for this function in ida will be released soon.
