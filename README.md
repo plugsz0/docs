@@ -3,8 +3,8 @@ documentation for finding addresses within RobloxPlayer on macOS. \
 currently supports arm64 (silicon) builds only, x86_64 (intel) documentation coming soon. 
 
 ## currently documented:
-print \
-luaL_errorL_ \
-UpdaterFunction
+`print` \
+`luaL_errorL_` \
+`UpdaterFunction`
 
 i will make all of the docs and this readme more organised soon.
