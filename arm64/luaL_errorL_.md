@@ -2,7 +2,7 @@
 in ida, open the idb then go to view->open subviews->strings \
 click command + f to search strings, and search `configuration execution timed out` \
 head over to the first and only XREF of the string (in this case the string is `configuration execution timed out`) \
-once there, click tab to decompile \
+once there, click tab to decompile
 
 the function being called with the args `configuration execution timed out` is the luaL_errorL_ function:
 ```c
