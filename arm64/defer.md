@@ -5,10 +5,10 @@ head over to the first and only XREF of the string (in this case the string is `
 once there, click tab to decompile \
 locate at the function pointer assignment directly under it:
 ```c
-    qword_10736E068 = (__int64)"desynchronize";
-    qword_10736E070 = (__int64)desynchronize; // used in task.desynchronize(), this is the desynchronize address/function
-    qword_10736E078 = (__int64)"defer";
-    qword_10736E080 = (__int64)defer; // used in task.defer(), this is the defer address/function
+    qword_GLOBAL = (__int64)"desynchronize";
+    qword_GLOBAL = (__int64)desynchronize; // used in task.desynchronize(), this is the desynchronize address/function
+    qword_GLOBAL = (__int64)"defer";
+    qword_GLOBAL = (__int64)defer; // used in task.defer(), this is the defer address/function
 ```
 
 the defer function's name has been renamed to `defer` to prevent confusion, in IDA it would look more like this:
