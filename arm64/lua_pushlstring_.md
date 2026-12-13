@@ -2,7 +2,7 @@
 in ida, open the idb then go to view->open subviews->strings \
 click command + f to search strings, and search `unfinished capture` \
 head over to the first and only XREF of the string (in this case the string `unfinished capture`) \
-once there, click tab to decompile \
+once there, click tab to decompile
 
 once you're in pseudocode view, navigate from the string we just x-ref'd down to the function in the return statement. that function is lua_pushlstring_ function:
 ```c
