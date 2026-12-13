@@ -7,7 +7,6 @@ currently supports arm64 (silicon) builds only, x86_64 (intel) documentation com
 `print` \
 `luaL_errorL_` \
 `UpdaterFunction`
-
 <sub>I will make all of the docs and this readme more organised once I finish working on some more docs.</sub>
 
 > [!CAUTION]
