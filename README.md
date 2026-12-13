@@ -1,13 +1,14 @@
-# dumpster docs
+# Dumpster Docs
 documentation for finding addresses within RobloxPlayer on macOS. \
 currently supports arm64 (silicon) builds only, x86_64 (intel) documentation coming soon. 
 
-## currently documented:
+## Currently Documented:
+### Addresses
 `print` \
 `luaL_errorL_` \
 `UpdaterFunction`
 
-i will make all of the docs and this readme more organised once i finish working on some more docs.
+I will make all of the docs and this readme more organised once I finish working on some more docs.
 
 > [!CAUTION]
 > **Disclaimer**
