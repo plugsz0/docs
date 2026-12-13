@@ -9,7 +9,7 @@ once you're in pseudocode view, navigate from the string we just x-ref'd down to
   if ( v6 != -2 )
   {
     if ( v6 == -1 )
-      sub_1024ADDFC(a1: v7, a2: "unfinished capture");
+      luaL_errorL_(a1: v7, a2: "unfinished capture");
     v8 = *(_QWORD *)(v5 + 48);
     return lua_pushlstring_(a1: v7, a2: v8, a3: v6);
   }
