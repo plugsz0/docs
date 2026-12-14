@@ -8,13 +8,15 @@ This documentation currently covers `5` addresses, which are listed below.
 
 `print` | [doc for this function](print.md)
 
+`defer` | [doc for this function](arm64/defer.md)
+
 `UpdaterFunction` | [doc for this function](UpdaterFunction.md)
 
 `luaL_errorL_` | [doc for this function](luaL_errolL_.md)
 
 `lua_pushlstring_` | [doc for this function](arm64/lua_pushlstring_.md)
 
-`defer` | [doc for this function](arm64/defer.md)
+`lua_getmetatable_` | [doc for this function](arm64/lua_getmetatable_md)
 
 > [!CAUTION]
 > **Disclaimer**
