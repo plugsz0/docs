@@ -12,7 +12,7 @@ This documentation currently covers `6` addresses, which are listed below.
 
 `UpdaterFunction` | [doc for this function](arm64/UpdaterFunction.md)
 
-`luaL_errorL_` | [doc for this function](arm64/luaL_errolL_.md)
+`luaL_errorL_` | [doc for this function](arm64/luaL_errorL_.md)
 
 `lua_pushlstring_` | [doc for this function](arm64/lua_pushlstring_.md)
 
