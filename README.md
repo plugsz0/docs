@@ -16,7 +16,7 @@ This documentation currently covers `6` addresses, which are listed below.
 
 `lua_pushlstring_` | [doc for this function](arm64/lua_pushlstring_.md)
 
-`lua_getmetatable_` | [doc for this function](arm64/lua_getmetatable_md)
+`lua_getmetatable_` | [doc for this function](arm64/lua_getmetatable_.md)
 
 > [!CAUTION]
 > **Disclaimer**
