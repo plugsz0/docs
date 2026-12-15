@@ -1,5 +1,5 @@
 # getglobalstate Address
-getglobalstate is pretty easy to find once you find the [lua_newthread Address](lua_newthread.md)
+getglobalstate is pretty easy to find once you find the [lua_newthread address](lua_newthread.md)
 
 once you've located lua_newthread, the first arg it's called with is the getglobalstate address:
 ```c
