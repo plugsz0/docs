@@ -2,7 +2,7 @@
 in ida, open the idb then go to view->open subviews->strings \
 click command + f to search strings and search `Script Start` \
 head over to the first and only XREF of the string \
-once there click tab to decompile \
+once there click tab to decompile
 
 the first function call immediately after the string (`Script Start`) is the lua_newthread function:
 
