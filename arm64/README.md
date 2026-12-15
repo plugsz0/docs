@@ -1,6 +1,6 @@
 ## Currently Documented for arm64
 ### Addresses:
-This documentation currently covers `8` addresses, which are listed below.
+This documentation currently covers `9` addresses, which are listed below.
 
 `print` | [doc for this function](addresses/print.md)
 
