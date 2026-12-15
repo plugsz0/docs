@@ -18,6 +18,8 @@ This documentation currently covers `6` addresses, which are listed below.
 
 `lua_getmetatable_` | [doc for this function](arm64/lua_getmetatable_.md)
 
+`luavm_load.md` | [doc for this function](arm64/luavm_load.md)
+
 > [!CAUTION]
 > **Disclaimer**
 >
