@@ -5,6 +5,8 @@ Currently supports arm64 (silicon) builds only, x86_64 (intel) documentation com
 You can access the documentation for finding addresses on arm64 [here](arm64/README.md). \
 You can access the documentation on some IDA fundamentals [here](ida-fundamentals/README.md).
 
+[![Discord](https://shields.io)](https://discord.gg/WJjspG7JGA)
+
 > [!CAUTION]
 > **Disclaimer**
 >
