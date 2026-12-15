@@ -1,6 +1,7 @@
 # Dumpster Docs
 Documentation for finding addresses (offsets coming soon) within the RobloxPlayer on macOS, alongside some IDA fundamentals. \
 Currently supports arm64 (silicon) builds only, x86_64 (intel) documentation coming soon. \
+
 You can access the documentation for finding addresses on arm64 [here](arm64/README.md). \
 You can access the documentation on some IDA fundamentals [here](ida-fundamentals/README.md).
 
