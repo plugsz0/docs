@@ -14,6 +14,8 @@ This documentation currently covers `8` addresses, which are listed below.
 
 `lua_getmetatable_` | [doc for this function](addresses/lua_getmetatable_.md)
 
-`luavm_load.md` | [doc for this function](addresses/luavm_load.md)
+`luavm_load` | [doc for this function](addresses/luavm_load.md)
 
-`lua_newthread.md` | [doc for this function](addresses/lua_newthread.md)
+`lua_newthread` | [doc for this function](addresses/lua_newthread.md)
+
+`getglobalstate` | [doc for this function](addresses/getglobalstate.md)
