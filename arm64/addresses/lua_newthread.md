@@ -10,3 +10,4 @@ the first function call immediately after the string (`Script Start`) is the lua
 sub_somefunction(a1: v75, a2: v20, a3: "Script Start");
 v74 = (_QWORD *)lua_newthread(a1: v20);
 ```
+a short video tutorial demonstrating how to find the address for this function in ida will be released soon.
