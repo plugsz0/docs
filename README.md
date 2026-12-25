@@ -2,7 +2,7 @@
 Documentation for finding addresses (offsets coming soon) within the RobloxPlayer on macOS, alongside some IDA fundamentals. \
 Currently supports arm64 (silicon) builds only, x86_64 (intel) documentation coming soon. 
 
-You can access the documentation for finding addresses on arm64 [here](arm64/README.md). \
+You can access the documentation for finding addresses on arm64 [here](docs/arm64/README.md). \
 You can access the documentation on some IDA fundamentals [here](ida-fundamentals/README.md).
 
 [![Discord](https://img.shields.io/discord/1490109857041219674?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/WJjspG7JGA)
